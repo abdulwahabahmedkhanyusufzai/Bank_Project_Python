@@ -126,3 +126,8 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 STATICFILES_DIRS = [BASE_DIR / 'static']
+
+# Vite Configuration
+VITE_DEV_MODE = os.getenv('VITE_DEV_MODE', 'True') == 'True'
+VITE_SERVER_URL = 'http://localhost:5173'
+VITE_MANIFEST_PATH = BASE_DIR / 'static' / 'dist' / '.vite' / 'manifest.json'
